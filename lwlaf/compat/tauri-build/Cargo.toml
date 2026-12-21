@@ -1,0 +1,14 @@
+[package]
+name = "tauri-build"
+description = "LwLaF's stand-in for the crate of this name"
+version = "2.99.0"
+edition = "2021"
+license = "BSD-3-Clause"
+publish = false
+
+[features]
+default = []
+codegen = []
+config-json5 = []
+config-toml = []
+isolation = []

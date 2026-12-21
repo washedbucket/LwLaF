@@ -1,0 +1,8 @@
+[package]
+name = "sysview"
+description = "The system's webview (WebView2, WKWebView, WebKitGTK) through its native interfaces, with no binding crates"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"

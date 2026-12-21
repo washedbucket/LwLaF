@@ -1,0 +1,45 @@
+[package]
+name = "tauri"
+description = "LwLaF's stand-in for the crate of this name"
+version = "2.99.0"
+edition = "2021"
+license = "BSD-3-Clause"
+publish = false
+
+[dependencies]
+lwlaf = { path = "../.." }
+nrl = { path = "../../../../Nrl" }
+url = { package = "waylink", path = "../../../../Libs/crates/waylink" }
+tauri-macros = { path = "../tauri-macros" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+[features]
+default = []
+wry = []
+compression = []
+common-controls-v6 = []
+x11 = []
+dynamic-acl = []
+tray-icon = []
+image-ico = []
+image-png = []
+protocol-asset = []
+devtools = []
+macos-private-api = []
+macos-proxy = []
+isolation = []
+custom-protocol = []
+native-tls = []
+native-tls-vendored = []
+rustls-tls = []
+test = []
+config-json5 = []
+config-toml = []
+webview-data-url = []
+linux-libxdo = []
+unstable = []
+tracing = []
+specta = []
+objc-exception = []
+linux-ipc-protocol = []
+process-relaunch-dangerous-allow-symlink-macos = []

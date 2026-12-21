@@ -1,0 +1,13 @@
+[package]
+name = "tauri-plugin-single-instance"
+description = "LwLaF's stand-in for the crate of this name"
+version = "2.99.0"
+edition = "2021"
+license = "BSD-3-Clause"
+publish = false
+
+[dependencies]
+tauri = { path = "../../tauri" }
+
+[features]
+deep-link = []

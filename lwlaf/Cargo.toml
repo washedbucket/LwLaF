@@ -1,0 +1,19 @@
+[package]
+name = "lwlaf"
+description = "LwLaF, the Cascade application framework: apps as packs (with mods and delta updates) on a prebuilt runtime, Tauri-style commands and events, in-process app:// assets, windowed or headless"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+lwlaf-packager = { path = "../packager" }
+extras.workspace = true
+tray.workspace = true
+netwrd.workspace = true
+tokio.workspace = true
+nrl = { path = "../../Nrl" }
+sysview = { path = "../sysview" }
+serde.workspace = true
+serde_json.workspace = true

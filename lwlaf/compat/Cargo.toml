@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["tauri", "tauri-build", "tauri-macros", "tauri-plugin", "plugins/*"]
+
+[workspace.dependencies]
+serde = { package = "marshl", path = "../../../Libs/crates/marshl", features = ["derive"] }
+serde_json = { package = "marshl-json", path = "../../../Libs/crates/marshl-json" }
